@@ -109,3 +109,9 @@
 - **Record-then-convert version for any Android phone:** [Mintaria for Android](https://github.com/Link2theWorld/Mintaria-Android); **Windows version:** [Mintaria](https://github.com/Link2theWorld/Mintaria)
 
 This repository hosts the product page, release notes and APKs; the application source code is not public.
+
+## 联系 · Contact
+
+问题和建议请提 [Issue](https://github.com/Link2theWorld/MintPhone-Realtime/issues)，也欢迎 Pull Request；其他事情请发邮件到 [i@fand.dev](mailto:i@fand.dev)。
+
+Questions and suggestions: open an [issue](https://github.com/Link2theWorld/MintPhone-Realtime/issues); pull requests are welcome. Anything else: [i@fand.dev](mailto:i@fand.dev).
