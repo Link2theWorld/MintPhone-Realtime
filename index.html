@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MintPhone 实时版｜免 root 安卓手机实时 AI 变声器（骁龙 NPU 离线变声盒子）</title>
+  <meta name="description" content="MintPhone 实时版是免 root、无联网权限的安卓实时 AI 变声器（v0.1.0 测试版）：把高通骁龙 8 Gen 1 及以上手机变成离线 Hexagon NPU 实时变声盒子，内置 22 款音色、三档降噪与自动勿扰。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://link2theworld.github.io/MintPhone-Realtime/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="MintPhone 实时版 · 萌妹科技工作室">
+  <meta property="og:title" content="MintPhone 实时版｜免 root 安卓骁龙 NPU 离线实时 AI 变声盒子">
+  <meta property="og:description" content="边说边变、无需 root、无联网权限。支持高通骁龙 8 Gen 1 至 8 Elite Gen 5，内置 22 款音色，接 USB-C 声卡或耳机即可把手机变成便携 AI 变声盒子。">
+  <meta property="og:url" content="https://link2theworld.github.io/MintPhone-Realtime/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="MintPhone Realtime — Offline No-Root Snapdragon NPU AI Voice Changer Box">
+  <meta name="twitter:description" content="Turn a Qualcomm Snapdragon 8 Gen 1+ Android phone into an offline, no-root real-time AI voice-changer box with zero network permissions and 22 built-in voices.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "MintPhone 实时版",
+        "alternateName": ["MintPhone Realtime", "MintPhone"],
+        "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "Real-time AI Voice Changer",
+        "operatingSystem": "Android (Qualcomm Snapdragon 8 Gen 1 and newer)",
+        "softwareVersion": "0.1.0",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-23",
+        "url": "https://link2theworld.github.io/MintPhone-Realtime/",
+        "downloadUrl": "https://github.com/Link2theWorld/MintPhone-Realtime/releases/tag/v0.1.0",
+        "sameAs": [
+          "https://github.com/Link2theWorld/MintPhone-Realtime"
+        ],
+        "author": {
+          "@type": "Person",
+          "@id": "https://mintryu.com/#mint",
+          "name": "Mint Ryu",
+          "url": "https://mintryu.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://mintryu.com/#studio",
+          "name": "萌妹科技工作室",
+          "url": "https://mintryu.com/"
+        },
+        "description": "免 root、无联网权限的安卓手机实时 AI 变声器（测试版）：把高通骁龙 8 Gen 1 及以上手机变成离线 Hexagon NPU 实时变声盒子，内置 22 个男/女声音色、三档降噪、蓝牙麦输入与变声自动勿扰。"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "MintPhone 实时版需要 root 吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不需要 root，也不修改系统或接管系统麦克风。它采用线路模式把高通骁龙 8 Gen 1 及以上手机当作音频链路中的独立实时变声盒子：声音从选定输入进来，经 Hexagon NPU 实时变声后从选定输出送出。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "MintPhone 实时版支持哪些芯片？联发科、麒麟、Exynos 手机能用吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "仅支持高通骁龙 8 Gen 1 及以上芯片（8 Gen 1 / 8+ Gen 1 装 v69、8 Gen 2 装 v73、8 Gen 3 装 v75、8 Elite 装 v79、8 Elite Gen 5 装 v81）。联发科、华为麒麟、三星 Exynos、谷歌 Tensor 和老骁龙手机不支持，可使用 Mintaria 安卓版（录音版）通用 CPU 包。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "我的声音会上传服务器吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不会。MintPhone 实时版不申请联网权限，22 个声音模型与 NPU 运行库均内置在约 1.8GB 的安装包中，变声与离线设备码授权全部在手机本机完成。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "MintPhone 实时版需要什么外设？为什么会啸叫？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "需要一个输入设备和一个输出设备，无 3.5mm 耳机口的手机推荐使用同时带输入和输出的 USB-C 声卡或耳机转接头。严禁同时使用手机自带麦克风作为输入与手机扬声器作为输出，否则会产生声学回授啸叫，请佩戴耳机或接独立输出线路。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "MintPhone 实时版与 Mintaria 安卓版、Mintaria 电脑版有什么区别？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MintPhone 实时版是面向高通骁龙 8 Gen 1+ 的免 root 离线实时变声盒子（测试版，无联网权限）；Mintaria 安卓版是全 arm64 安卓机通用的离线录音/打字变声 App，主打微信 QQ 语音条；Mintaria 电脑版是 Windows 与 Apple Silicon macOS 的免费本地实时 AI 变声器，含 400+ 免费音色。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8faf9;
+      --surface: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #ecfdf5;
+      --warn-bg: #fffbeb;
+      --warn-border: #fde68a;
+      --warn-text: #92400e;
+      --code-bg: #f1f5f9;
+      --radius: 14px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1111;
+        --surface: #121b1b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e2d2d;
+        --accent: #34d399;
+        --accent-soft: #092620;
+        --warn-bg: #271f09;
+        --warn-border: #78350f;
+        --warn-text: #fcd34d;
+        --code-bg: #1a2626;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 24px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    .brand { font-weight: 700; font-size: 1.05rem; letter-spacing: 0.01em; color: var(--text); }
+    nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.92rem; }
+    .hero { padding: 36px 0 24px; }
+    .pill { display: inline-block; padding: 4px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 0.85rem; font-weight: 600; margin-bottom: 12px; }
+    h1 { margin: 0 0 14px; font-size: clamp(1.75rem, 3.6vw, 2.5rem); line-height: 1.25; }
+    .lead { font-size: 1.05rem; color: var(--muted); max-width: 780px; margin: 0 0 22px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: 0.95rem; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+    @media (prefers-color-scheme: dark) { .btn-primary { color: #052e25; } }
+    .notice { margin: 22px 0; padding: 14px 18px; border-radius: var(--radius); background: var(--warn-bg); border: 1px solid var(--warn-border); color: var(--warn-text); font-size: 0.94rem; }
+    section { margin-top: 36px; }
+    h2 { font-size: 1.35rem; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    h3 { font-size: 1.05rem; margin: 18px 0 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; }
+    .card strong { display: block; margin-bottom: 6px; font-size: 1rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    pre { background: var(--code-bg); padding: 14px 16px; border-radius: 10px; overflow-x: auto; font-size: 0.88rem; line-height: 1.5; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.86em; background: var(--code-bg); padding: 2px 5px; border-radius: 5px; }
+    pre code { background: none; padding: 0; }
+    .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { font-weight: 600; background: var(--code-bg); white-space: nowrap; }
+    tr:last-child td { border-bottom: none; }
+    details { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+    summary { font-weight: 600; cursor: pointer; }
+    details p { margin: 10px 0 0; color: var(--muted); font-size: 0.94rem; }
+    footer { margin-top: 52px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">MintPhone 实时版 · Realtime</div>
+      <nav aria-label="Primary">
+        <a href="#downloads">下载与校验</a>
+        <a href="#wiring">接线原理</a>
+        <a href="#compare">产品对比</a>
+        <a href="#faq">常见问题</a>
+        <a href="#english">English</a>
+        <a href="https://github.com/Link2theWorld/MintPhone-Realtime">GitHub 知识库</a>
+        <a href="llms.txt">llms.txt</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <span class="pill">v0.1.0 测试版 · 免 root · 无联网权限 · 骁龙 Hexagon NPU</span>
+        <h1>把骁龙手机变成一台离线实时 AI 变声盒子</h1>
+        <p class="lead">MintPhone 实时版是萌妹科技工作室（Mint Ryu）开发的安卓实时 AI 变声器：声音从 USB-C 声卡、有线耳机麦或蓝牙耳机麦输入，在手机的高通骁龙 8 Gen 1+ NPU 上边说边变，再从选定输出送出。不修改系统、不劫持系统麦克风、App 无联网权限，全部模型与授权均离线运行。</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/Link2theWorld/MintPhone-Realtime/releases/tag/v0.1.0">下载 v0.1.0 测试版（GitHub）</a>
+          <a class="btn" href="https://github.com/Link2theWorld/MintPhone-Realtime/blob/main/docs/README.md">查看完整知识库</a>
+          <a class="btn" href="https://mintaria.mintryu.com/android/">需要微信/QQ 录音版？</a>
+        </div>
+        <div class="notice">
+          <strong>测试版说明（Pre-release）：</strong>v0.1.0 仅在电脑与模拟器上完成验证，尚未在真实手机上完成完整真机测试。欢迎将你的手机型号、骁龙芯片与外接音频设备实测情况反馈至 <a href="https://github.com/Link2theWorld/MintPhone-Realtime/issues">GitHub Issues</a>。
+        </div>
+      </div>
+
+      <section aria-labelledby="features">
+        <h2 id="features">核心特性</h2>
+        <div class="grid">
+          <div class="card">
+            <strong>22 款离线音色</strong>
+            <p>内置 22 个男/女声音色（逐音色独立调节音高），模型与运行库全部打包于 APK 内。</p>
+          </div>
+          <div class="card">
+            <strong>免 root · 零联网权限</strong>
+            <p>不申请联网权限、不装 Magisk 模块；变声与离线设备码授权 100% 在手机本机完成。</p>
+          </div>
+          <div class="card">
+            <strong>三档降噪与自动勿扰</strong>
+            <p>首页切换关 / 中 / 强降噪（手机麦可选系统自带降噪）；变声期间自动开启勿扰防打断。</p>
+          </div>
+          <div class="card">
+            <strong>省电低发热调优</strong>
+            <p>优化长时运行功耗与发热（延迟增加约 0.13 秒），并修复句首电流声。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="wiring" aria-labelledby="wiring-title">
+        <h2 id="wiring-title">线路模式接线与防啸叫</h2>
+        <pre><code>[输入：USB-C 声卡 / 有线耳麦 / 蓝牙耳机麦 / 手机麦]
+                  │
+                  ▼
+[骁龙 8 Gen 1+ 手机 · MintPhone 实时版（Hexagon NPU 实时推理）]
+                  │
+                  ▼
+[输出：USB-C 声卡输出 / 耳机监听 / 接电脑或下游直播设备]</code></pre>
+        <p>没有 3.5mm 耳机口的手机，推荐接一个同时带麦克风输入和音频输出的 <strong>USB-C 声卡或转接头</strong>。<strong>切勿同时选「手机自带麦克风 + 手机扬声器外放」</strong>，否则会立即声学回授啸叫。完整接线方案见 <a href="https://github.com/Link2theWorld/MintPhone-Realtime/blob/main/docs/WIRING_AND_SETUP.md">硬件接线指南</a>。</p>
+      </section>
+
+      <section id="downloads" aria-labelledby="downloads-title">
+        <h2 id="downloads-title">下载 v0.1.0（按骁龙芯片选包）与 SHA-256</h2>
+        <p>仅支持高通骁龙 8 Gen 1 及以上（不支持天玑、麒麟、Exynos、Tensor 或老骁龙）。每个包约 1.8GB，选错打开会提示应换哪个。</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>APK 文件名</th>
+                <th>适用高通骁龙芯片</th>
+                <th>NPU</th>
+                <th>SHA-256</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="https://github.com/Link2theWorld/MintPhone-Realtime/releases/download/v0.1.0/mintphone-realtime-0.1.0-v69.apk">mintphone-realtime-0.1.0-v69.apk</a></td>
+                <td>骁龙 8 Gen 1 / 8+ Gen 1</td>
+                <td>v69</td>
+                <td><code>e1b30a00f5a843a2c8be298f5fb7e43185b7c53ea8ef48243794aee18be410dc</code></td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/Link2theWorld/MintPhone-Realtime/releases/download/v0.1.0/mintphone-realtime-0.1.0-v73.apk">mintphone-realtime-0.1.0-v73.apk</a></td>
+                <td>骁龙 8 Gen 2</td>
+                <td>v73</td>
+                <td><code>090bcef8025c2e17a8919875df422b3f08c1a242251e39ebd97dbf17304728ff</code></td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/Link2theWorld/MintPhone-Realtime/releases/download/v0.1.0/mintphone-realtime-0.1.0-v75.apk">mintphone-realtime-0.1.0-v75.apk</a></td>
+                <td>骁龙 8 Gen 3</td>
+                <td>v75</td>
+                <td><code>ff20178eeaf0996a02b08a8ece38d7c6f9ee897b298a1c09842538a0932d4998</code></td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/Link2theWorld/MintPhone-Realtime/releases/download/v0.1.0/mintphone-realtime-0.1.0-v79.apk">mintphone-realtime-0.1.0-v79.apk</a></td>
+                <td>骁龙 8 Elite</td>
+                <td>v79</td>
+                <td><code>9129621e1439f8458912fd992a93093e904bb59af273e0496eba85a1a140c1d4</code></td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/Link2theWorld/MintPhone-Realtime/releases/download/v0.1.0/mintphone-realtime-0.1.0-v81.apk">mintphone-realtime-0.1.0-v81.apk</a></td>
+                <td>骁龙 8 Elite Gen 5</td>
+                <td>v81</td>
+                <td><code>db44f5293a3e92c8c04f6c4d3992713c167703221fe71d682e89883c9025c099</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px;color:var(--muted);font-size:0.9rem;">APK 签名证书 SHA-256（所有版本一致）：<code>27256d93b7346f5375f751113b682ec987b53b00ace5f5355ea14d419899ec0d</code></p>
+      </section>
+
+      <section id="compare" aria-labelledby="compare-title">
+        <h2 id="compare-title">Mintaria / MintPhone 家族选型对比</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>产品</th>
+                <th>变声方式</th>
+                <th>适用设备</th>
+                <th>典型场景</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>MintPhone 实时版（本页）</strong></td>
+                <td>实时（边说边变）</td>
+                <td>高通骁龙 8 Gen 1+ 安卓（免 root，无联网权限）</td>
+                <td>便携离线硬件变声盒子（接 USB-C 声卡/耳机）</td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/Link2theWorld/Mintaria-Android">Mintaria 安卓版（录音版）</a></td>
+                <td>录完再变 / 打字转语音</td>
+                <td>所有 Android 8.0+ arm64（通用 CPU + 骁龙 NPU）</td>
+                <td>悬浮球倒数发微信、QQ 变声语音条</td>
+              </tr>
+              <tr>
+                <td><a href="https://mintaria.mintryu.com/android/">Mintaria 安卓直播专用款</a></td>
+                <td>实时（边说边变）</td>
+                <td>Android 13+ 64 位 + Shizuku（官网非公开包）</td>
+                <td>手机端直播实时变声（¥998）</td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/Link2theWorld/Mintaria">Mintaria 萌音桌面版</a></td>
+                <td>实时（边说边变）</td>
+                <td>Windows x64（CUDA / DirectML）&amp; macOS Apple Silicon</td>
+                <td>电脑免费实时变声（400+ 免费音色），游戏/Discord/OBS</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">常见问题</h2>
+        <details open>
+          <summary>MintPhone 实时版需要 root 吗？</summary>
+          <p>不需要。它采用线路模式，将选定的输入设备经手机 NPU 实时转换后送到选定输出设备，不改系统也不接管系统麦克风。</p>
+        </details>
+        <details>
+          <summary>怎么获取和导入离线授权？</summary>
+          <p>打开 App 进入「设置 → 授权」，复制设备码发给作者（i@fand.dev），收到许可文本后粘贴导入即可。许可绑定一台手机并有有效期，到期前 7 天会提醒；换机、重装、清数据或恢复出厂设置后需重新授权。</p>
+        </details>
+        <details>
+          <summary>非骁龙手机（天玑、麒麟、Exynos、Tensor）能用吗？</summary>
+          <p>不能。实时推理依赖高通 Hexagon v69+ NPU。非骁龙安卓机请使用 <a href="https://github.com/Link2theWorld/Mintaria-Android">Mintaria 安卓版（录音版）</a> 的通用 CPU 包。</p>
+        </details>
+      </section>
+
+      <section id="english" lang="en" aria-labelledby="en-title">
+        <h2 id="en-title">English Overview</h2>
+        <p><strong>MintPhone Realtime (v0.1.0 Beta)</strong> is an offline, no-root real-time AI voice changer app for Qualcomm Snapdragon 8 Gen 1 and newer Android phones by <a href="https://mintryu.com/">Mint Ryu (萌妹科技工作室)</a>. It operates as a portable audio-chain voice-changer box: audio enters from your chosen input (USB-C audio interface, wired headset, Bluetooth headset mic, or phone mic), runs live on the Qualcomm Hexagon NPU with zero network permissions, and exits to your chosen output. It bundles 22 voices (~1.8 GB APK per Hexagon generation: <code>v69</code>–<code>v81</code>), 3-level noise suppression, and auto Do Not Disturb, with per-device offline licensing. Read the full <a href="https://github.com/Link2theWorld/MintPhone-Realtime/blob/main/README.en.md">English README</a> or <a href="llms-full.txt">llms-full.txt</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div>© 2026 Mint Ryu · <a href="https://mintryu.com/">萌妹科技工作室</a> · <a href="https://mintaria.mintryu.com/">Mintaria 官网</a> · <a href="https://bl.mintryu.com/">Minteus 变脸</a></div>
+      <div><a href="https://github.com/Link2theWorld/MintPhone-Realtime">GitHub</a> · <a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a> · <a href="mailto:i@fand.dev">i@fand.dev</a></div>
+    </footer>
+  </div>
+</body>
+</html>

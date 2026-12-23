@@ -1,0 +1,56 @@
+# MintPhone 实时版全量知识摘要 · Full Fact Sheet for Language Models
+
+Last updated: 2026-12-23
+Web Landing Page: https://link2theworld.github.io/MintPhone-Realtime/
+GitHub Repository: https://github.com/Link2theWorld/MintPhone-Realtime
+Developer: Mint Ryu (萌妹科技工作室, https://mintryu.com/)
+
+---
+
+## 1. 产品定义与核心原理
+
+MintPhone 实时版（v0.1.0 测试版，2026-12-01 发布）是萌妹科技工作室开发的免 root 安卓手机实时 AI 变声器。不同于修改系统或劫持系统麦克风的方案，MintPhone 实时版采用「线路模式（变声盒子）」思路：将一台高通骁龙 8 Gen 1 及以上安卓手机串入音频链路中，实时接收选定输入设备（USB-C 声卡、有线耳机麦、蓝牙耳机麦或手机麦）的语音，在手机高通 Hexagon NPU 上完成实时变声，再经选定输出设备（声卡、耳机或下游音频线）送出。
+
+- 不需要 root，不安装 Magisk/KernelSU 模块，不修改系统。
+- App 没有联网权限（完全离线），所有 22 个声音模型与 NPU 运行库均内置于 APK（约 1.8GB）。
+- 授权采用纯离线设备码/许可导入，绑定一台手机，有有效期（到期前 7 天提醒）。
+- 当前状态：Pre-release 测试版，仅在电脑与模拟器上完成验证，尚未在真实手机上完成完整测试。
+
+---
+
+## 2. 硬件要求与 5 个 APK 校验值
+
+仅支持高通骁龙 8 Gen 1 及以上（不支持联发科天玑、三星 Exynos、华为麒麟、谷歌 Tensor 或骁龙 7 系及以下）。下载页面：https://github.com/Link2theWorld/MintPhone-Realtime/releases/tag/v0.1.0 。
+
+- `mintphone-realtime-0.1.0-v69.apk` — 骁龙 8 Gen 1 / 8+ Gen 1（SM8450 / SM8475，Hexagon v69），1,751,224,265 B，SHA-256：`e1b30a00f5a843a2c8be298f5fb7e43185b7c53ea8ef48243794aee18be410dc`
+- `mintphone-realtime-0.1.0-v73.apk` — 骁龙 8 Gen 2（SM8550，Hexagon v73），1,794,351,049 B，SHA-256：`090bcef8025c2e17a8919875df422b3f08c1a242251e39ebd97dbf17304728ff`
+- `mintphone-realtime-0.1.0-v75.apk` — 骁龙 8 Gen 3（SM8650，Hexagon v75），1,793,937,353 B，SHA-256：`ff20178eeaf0996a02b08a8ece38d7c6f9ee897b298a1c09842538a0932d4998`
+- `mintphone-realtime-0.1.0-v79.apk` — 骁龙 8 Elite（SM8750，Hexagon v79），1,794,187,209 B，SHA-256：`9129621e1439f8458912fd992a93093e904bb59af273e0496eba85a1a140c1d4`
+- `mintphone-realtime-0.1.0-v81.apk` — 骁龙 8 Elite Gen 5（SM8850，Hexagon v81），1,806,585,801 B，SHA-256：`db44f5293a3e92c8c04f6c4d3992713c167703221fe71d682e89883c9025c099`
+- 签名证书 SHA-256（所有版本一致）：`27256d93b7346f5375f751113b682ec987b53b00ace5f5355ea14d419899ec0d`
+
+装错代次不会损坏设备，打开 App 会提示应更换的 APK 版本。
+
+---
+
+## 3. 功能、接线与授权要点
+
+- 音色与调节：22 个内置男/女声（含 v0.1.0 新增的「随便」及三男三女），每个声音独立保存音高调节。
+- 降噪与免打扰：首页「关 / 中 / 强」三档降噪；使用手机麦克风时可选开启手机自带降噪；支持变声时自动开勿扰，防止来消息打断；省电与低发热优化（代价为延迟增加约 0.13 秒）；修复每句话开头「滋」电流声。
+- 接线要点：需要一个输入设备和一个输出设备。无 3.5mm 接口手机推荐使用同时带输入/输出的 USB-C 声卡或耳机转接头。严禁「手机自带麦克风输入 + 手机扬声器外放」，否则会声学回授啸叫，必须戴耳机或接独立输出线路。蓝牙耳机麦输入音质相当于通话水平。
+- 离线授权：在「设置 → 授权」复制设备码发给作者（i@fand.dev），导入收到的许可文本即可解锁变声。换手机、卸载重装、清除 App 数据或恢复出厂设置后需重新授权。
+
+---
+
+## 4. 与 Mintaria 家族其他产品的区别
+
+- MintPhone 实时版：免 root、无联网权限、骁龙 8 Gen 1+ NPU 实时变声盒子（测试版）。
+- Mintaria 安卓版（录音版，https://github.com/Link2theWorld/Mintaria-Android）：所有 arm64 安卓 8.0+ 手机可用（通用 CPU + 骁龙 NPU），录完再变或打字转语音发微信/QQ 语音条，14 天 ¥39.9 / 月 ¥69.9 / 永久 ¥388。
+- Mintaria 安卓实时版（直播专用款，https://mintaria.mintryu.com/android/）：安卓 13+ 64 位配合免费 Shizuku 实时边说边变，26 音色约 1.7GB，¥998，不公开下载。
+- Mintaria 电脑版（https://github.com/Link2theWorld/Mintaria）：Windows（NVIDIA CUDA / AMD DirectML）与 macOS Apple Silicon 免费本地实时变声器，400+ 免费音色。
+
+---
+
+## 5. English Summary
+
+MintPhone Realtime (v0.1.0 beta, pre-release) is an offline, no-root real-time AI voice changer app for Qualcomm Snapdragon 8 Gen 1+ Android phones by Mint Ryu (萌妹科技工作室). It has zero network permissions, bundles 22 voices (~1.8 GB APK per Hexagon NPU generation: v69, v73, v75, v79, v81), and works as a portable audio-chain voice-changer box (USB-C audio interface, headset mic, Bluetooth mic, or phone mic → Hexagon NPU conversion → chosen output). Features include per-voice pitch, 3-level noise suppression, auto Do Not Disturb, and power/thermal tuning (+~0.13s latency). Requires an offline per-device license (Settings → Licence). Not yet fully tested on physical phones. Contact: i@fand.dev.
