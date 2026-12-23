@@ -1,4 +1,4 @@
-# MintPhone 实时版｜免 root 安卓手机实时 AI 变声器（骁龙 NPU 离线变声盒子）
+# MintPhone 实时版｜免 root 安卓实时变声器 · 手机实时变声（骁龙 NPU 不联网变声盒子）
 
 [![最新版本](https://img.shields.io/github/v/release/Link2theWorld/MintPhone-Realtime?include_prereleases&label=%E6%9C%80%E6%96%B0%E6%B5%8B%E8%AF%95%E7%89%88)](https://github.com/Link2theWorld/MintPhone-Realtime/releases)
 [![平台](https://img.shields.io/badge/platform-Android%20%E9%AA%81%E9%BE%99%208%20Gen%201%2B-3DDC84)](docs/SNAPDRAGON_NPU.md)
@@ -8,7 +8,7 @@
 
 [English Documentation](README.en.md) · [在线文档页](https://link2theworld.github.io/MintPhone-Realtime/) · [知识库总目录](docs/README.md) · [接线与音频链路指南](docs/WIRING_AND_SETUP.md) · [骁龙 NPU 机型对照](docs/SNAPDRAGON_NPU.md) · [离线授权与测试说明](docs/LICENSING_AND_BETA.md) · [FAQ](docs/FAQ.md) · [llms.txt](llms.txt)
 
-> **MintPhone 实时版是一款免 root、零联网权限的安卓手机实时 AI 变声 App**，由独立开发者 [Mint Ryu（萌妹科技工作室）](https://mintryu.com/) 开发：把高通骁龙 8 Gen 1 及以上手机变成一台**便携离线实时「变声盒子」**。声音从你选择的输入设备（USB-C 声卡、带麦耳机、蓝牙耳机麦或手机麦克风）进入，在手机的高通 Hexagon NPU 上**边说边变**，再从指定输出设备送出。**不需要 root、不改系统、App 无联网权限、全部推理与离线授权均在本机完成。**
+> **MintPhone 实时版是一款免 root、不联网的安卓实时变声器（手机实时变声 App）**，由独立开发者 [Mint Ryu（萌妹科技工作室）](https://mintryu.com/) 开发：把高通骁龙 8 Gen 1 及以上手机直接变成一台**便携硬件变声盒子替代方案**。声音从你选择的输入设备（USB-C 声卡、带麦耳机、蓝牙耳机麦或手机麦克风）进入，在手机的高通 Hexagon NPU 上**边说边变**，再从指定输出设备送出。**不需要 root、不改系统、App 不联网（无联网权限）、全部 22 款模型推理与离线授权均在本机完成。**
 >
 > **产品区分**：
 > - 如果你只是想在微信、QQ 发变声语音条，或使用的是天玑/麒麟/Exynos/老骁龙手机，请用 **[Mintaria 安卓版（录音/打字版）](https://github.com/Link2theWorld/Mintaria-Android)**（所有 arm64 安卓手机可装）。
