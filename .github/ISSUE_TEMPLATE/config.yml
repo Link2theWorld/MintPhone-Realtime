@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 接线指南与芯片对照知识库 · Knowledge Base
+    url: https://github.com/Link2theWorld/MintPhone-Realtime/blob/main/docs/README.md
+    about: 查看 USB-C 声卡接线、防啸叫规则与骁龙 NPU 代次选型。
+  - name: 在线文档主页 · Project Site
+    url: https://link2theworld.github.io/MintPhone-Realtime/
+    about: MintPhone 实时版在线概览与校验清单。
+  - name: 安全漏洞私密报告 · Security Vulnerability
+    url: https://github.com/Link2theWorld/MintPhone-Realtime/security/advisories/new
+    about: 请勿公开披露漏洞细节或设备码/许可。

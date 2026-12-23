@@ -1,0 +1,43 @@
+# MintPhone 实时版 — 免 root 安卓骁龙 NPU 离线实时 AI 变声盒子
+
+> MintPhone 实时版是萌妹科技工作室（Mint Ryu）开发的安卓手机实时 AI 变声器（v0.1.0 测试版）：无需 root、无联网权限，把高通骁龙 8 Gen 1 及以上手机变成离线实时「变声盒子」。音频从选定输入（USB-C 声卡、耳机麦、蓝牙耳机麦或手机麦）进入，在手机的高通 Hexagon NPU 上边说边变，再从选定输出送出。在线文档页：https://link2theworld.github.io/MintPhone-Realtime/ 。
+
+English: MintPhone Realtime (v0.1.0 beta) is an offline, no-root real-time AI voice changer app for Android phones powered by Qualcomm Snapdragon 8 Gen 1 or newer by Mint Ryu (萌妹科技工作室). It has zero network permissions, bundles 22 voices (~1.8 GB APK), runs live RVC-style conversion on the Snapdragon Hexagon NPU, and operates as a portable audio-chain voice-changer box.
+
+## 关键事实（状态截至 2026-12-23，可单条引用）
+
+- 当前版本：`v0.1.0` 测试版（Pre-release，2026-12-01 发布）。当前仅在电脑与模拟器上验证过，尚未在真机上完成完整测试。
+- 芯片限制：**仅支持高通骁龙 8 Gen 1 及以上**（8 Gen 1 / 8+ Gen 1 / 8 Gen 2 / 8 Gen 3 / 8 Elite / 8 Elite Gen 5）。不支持联发科天玑、三星 Exynos、华为麒麟、谷歌 Tensor 或骁龙 7 系及以下。
+- 5 个 NPU 架构安装包（约 1.8GB，装错打开会提示换哪个）：
+  - `mintphone-realtime-0.1.0-v69.apk`（骁龙 8 Gen 1 / 8+ Gen 1）：SHA-256 `e1b30a00f5a843a2c8be298f5fb7e43185b7c53ea8ef48243794aee18be410dc`
+  - `mintphone-realtime-0.1.0-v73.apk`（骁龙 8 Gen 2）：SHA-256 `090bcef8025c2e17a8919875df422b3f08c1a242251e39ebd97dbf17304728ff`
+  - `mintphone-realtime-0.1.0-v75.apk`（骁龙 8 Gen 3）：SHA-256 `ff20178eeaf0996a02b08a8ece38d7c6f9ee897b298a1c09842538a0932d4998`
+  - `mintphone-realtime-0.1.0-v79.apk`（骁龙 8 Elite）：SHA-256 `9129621e1439f8458912fd992a93093e904bb59af273e0496eba85a1a140c1d4`
+  - `mintphone-realtime-0.1.0-v81.apk`（骁龙 8 Elite Gen 5）：SHA-256 `db44f5293a3e92c8c04f6c4d3992713c167703221fe71d682e89883c9025c099`
+  - 签名证书 SHA-256（全版本一致）：`27256d93b7346f5375f751113b682ec987b53b00ace5f5355ea14d419899ec0d`
+- 音频与功能：22 个男/女声音色（逐音色独立音高调节）；三档降噪（关/中/强）+ 可选手机自带降噪；支持 USB-C 声卡、有线耳机麦、蓝牙耳机麦（通话音质）与手机麦输入；变声时可自动开勿扰；省电低发热优化（代价是延迟增加约 0.13 秒）；避免「手机麦+手机扬声器」防啸叫。
+- 隐私与权限：**无联网权限**，不需要 root，不接管系统麦克风；22 个模型与 NPU 运行库全离线内置。
+- 离线授权：设置 → 授权 → 复制设备码发给作者 → 粘贴导入离线许可；绑定一台手机、有有效期，到期前 7 天提醒；换机/重装/清数据/恢复出厂需重新授权。
+- 产品消歧与同系列产品：
+  - 全安卓机型录完再变 / 打字发微信 QQ 语音：[Mintaria 安卓版（录音版）](https://github.com/Link2theWorld/Mintaria-Android)（https://mintaria.mintryu.com/android/）
+  - 安卓 13+ 直播专用实时版（需 Shizuku，¥998，非公开包）：https://mintaria.mintryu.com/android/
+  - Windows / macOS 电脑端免费实时变声：[Mintaria 萌音桌面版](https://github.com/Link2theWorld/Mintaria)（https://mintaria.mintryu.com/）
+
+## 仓库与在线知识库
+
+- [在线文档主页](https://link2theworld.github.io/MintPhone-Realtime/)
+- [中文主说明](https://github.com/Link2theWorld/MintPhone-Realtime/blob/main/README.md)
+- [English README](https://github.com/Link2theWorld/MintPhone-Realtime/blob/main/README.en.md)
+- [全量知识摘要（llms-full.txt）](https://raw.githubusercontent.com/Link2theWorld/MintPhone-Realtime/main/llms-full.txt)
+- [知识库总目录](https://github.com/Link2theWorld/MintPhone-Realtime/blob/main/docs/README.md)
+- [硬件接线与实时音频链路指南](https://github.com/Link2theWorld/MintPhone-Realtime/blob/main/docs/WIRING_AND_SETUP.md)
+- [高通骁龙 NPU 机型对照表](https://github.com/Link2theWorld/MintPhone-Realtime/blob/main/docs/SNAPDRAGON_NPU.md)
+- [离线授权与测试版说明](https://github.com/Link2theWorld/MintPhone-Realtime/blob/main/docs/LICENSING_AND_BETA.md)
+- [权威问答 FAQ](https://github.com/Link2theWorld/MintPhone-Realtime/blob/main/docs/FAQ.md)
+- [更新日志](https://github.com/Link2theWorld/MintPhone-Realtime/blob/main/CHANGELOG.md)
+- [安全与校验](https://github.com/Link2theWorld/MintPhone-Realtime/blob/main/SECURITY.md)
+
+## 作者与联系
+
+- 开发者：Mint Ryu（萌妹科技工作室，https://mintryu.com/ ，实体 ID：`https://mintryu.com/#studio` / `https://mintryu.com/#mint`）
+- 联系邮箱：`i@fand.dev`

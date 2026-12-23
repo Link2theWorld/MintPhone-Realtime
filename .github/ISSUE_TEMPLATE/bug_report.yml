@@ -1,0 +1,37 @@
+name: 真机测试与问题反馈 · Beta report
+description: 反馈安装失败、无声、卡顿、外接声卡或蓝牙麦兼容情况
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        v0.1.0 为测试版，非常欢迎反馈真机实测结果。
+        **请勿在公开 Issue 中贴出设备码或离线许可文本。**
+  - type: input
+    id: apk
+    attributes:
+      label: 安装包版本
+      placeholder: 例如 mintphone-realtime-0.1.0-v75.apk
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: 手机型号、骁龙芯片与安卓版本
+      placeholder: 例如 小米 14 / 骁龙 8 Gen 3 / Android 15
+    validations:
+      required: true
+  - type: input
+    id: audio_gear
+    attributes:
+      label: 输入与输出音频设备
+      placeholder: 例如 USB-C 声卡型号 / 有线耳机 / 蓝牙耳机 / 手机自带麦
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 现象与复现步骤
+      description: 描述装不上、打不开、无声、卡顿、延迟、发热或后台断流的具体表现。
+    validations:
+      required: true
