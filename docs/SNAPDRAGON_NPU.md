@@ -6,7 +6,7 @@ MintPhone 实时版依赖高通骁龙旗舰芯片内置的 **Hexagon NPU** 进�
 
 ## 一、5 个安装包与骁龙芯片对照表（v0.1.0 测试版）
 
-下载页面：[GitHub Release v0.1.0](https://github.com/Link2theWorld/MintPhone-Realtime/releases/tag/v0.1.0)。每个安装包约 **1.8GB**（已内置全部 22 个声音模型与对应 NPU 运行库）。
+v0.1.0 已暂停公开下载，以下信息供已有安装包的用户核对文件。每个安装包约 **1.8GB**（已内置全部 22 个声音模型与对应 NPU 运行库）。
 
 | APK 文件名 | 适用高通骁龙芯片 | SoC 型号代号 | Hexagon 架构 | 精确大小（字节） | SHA-256 |
 | --- | --- | --- | --- | ---: | --- |

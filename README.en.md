@@ -1,12 +1,11 @@
 # MintPhone Realtime — Offline No-Root Snapdragon NPU Real-Time AI Voice Changer Box for Android
 
-[![Latest Beta](https://img.shields.io/github/v/release/Link2theWorld/MintPhone-Realtime?include_prereleases&label=latest%20beta)](https://github.com/Link2theWorld/MintPhone-Realtime/releases)
 [![Platform](https://img.shields.io/badge/platform-Snapdragon%208%20Gen%201%2B-3DDC84)](docs/SNAPDRAGON_NPU.md)
 [![Docs Site](https://img.shields.io/badge/site-link2theworld.github.io%2FMintPhone--Realtime-10b981)](https://link2theworld.github.io/MintPhone-Realtime/)
 [![Knowledge Base](https://img.shields.io/badge/knowledge%20base-docs%2F-0ea5e9)](docs/README.md)
 [![LLMs](https://img.shields.io/badge/GEO-llms.txt-6366f1)](llms.txt)
 
-[简体中文 README](README.md) · [Web Landing Page](https://link2theworld.github.io/MintPhone-Realtime/) · [Knowledge Base](docs/README.md) · [Wiring Guide](docs/WIRING_AND_SETUP.md) · [Snapdragon NPU Matrix](docs/SNAPDRAGON_NPU.md) · [Releases](https://github.com/Link2theWorld/MintPhone-Realtime/releases) · [llms.txt](llms.txt)
+[简体中文 README](README.md) · [Web Landing Page](https://link2theworld.github.io/MintPhone-Realtime/) · [Knowledge Base](docs/README.md) · [Wiring Guide](docs/WIRING_AND_SETUP.md) · [Snapdragon NPU Matrix](docs/SNAPDRAGON_NPU.md) · [llms.txt](llms.txt)
 
 > **MintPhone Realtime is an offline, no-root Android real-time voice changer app and portable hardware voice changer alternative** for Qualcomm Snapdragon Android phones by indie developer [Mint Ryu (萌妹科技工作室)](https://mintryu.com/). It turns a Snapdragon 8 Gen 1 or newer phone into a dedicated **offline real-time voice changer box**: audio enters from your chosen input (USB-C audio interface, wired headset mic, Bluetooth headset mic, or phone mic), is converted live on the phone's **Qualcomm Hexagon NPU**, and exits through your chosen output. **No root required, zero network permission, 100% on-device inference and offline licensing.**
 >
@@ -24,13 +23,13 @@
 | Built-in Voices | **22 voices** (male & female) with per-voice adjustable pitch |
 | Audio & Power Features | 3-level noise suppression (Off / Medium / Strong) + optional system mic denoiser, Bluetooth headset mic input, auto Do Not Disturb while active, power-saving thermal optimization (+~0.13s latency trade-off) |
 | Privacy | **Zero network permission**; all 22 voice models and NPU runtimes are bundled inside the ~1.8 GB APK; offline license import |
-| Licensing | Per-device offline license with expiration (7-day expiry reminder). Copy device code in **Settings → Licence** and send to the author |
+| Licensing | Per-device offline license with expiration (7-day expiry reminder). Imported in **Settings → Licence** |
 
 ---
 
-## Downloads (v0.1.0 Beta) & SHA-256 Checksums
+## v0.1.0 Beta APKs & SHA-256 Checksums
 
-Download the single APK matching your Snapdragon Hexagon NPU generation (~1.8 GB each) from **[GitHub v0.1.0](https://github.com/Link2theWorld/MintPhone-Realtime/releases/tag/v0.1.0)**:
+**Public downloads of v0.1.0 are paused.** The checksums below are for users who already have an APK (one per Snapdragon Hexagon NPU generation, ~1.8 GB each):
 
 | APK File | Snapdragon SoC | Hexagon NPU | SHA-256 |
 | --- | --- | --- | --- |

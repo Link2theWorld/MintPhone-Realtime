@@ -1,6 +1,6 @@
 # 更新日志 · Changelog
 
-所有发布包与 `SHA256SUMS.txt` 均发布于 [GitHub Releases](https://github.com/Link2theWorld/MintPhone-Realtime/releases)。
+v0.1.0 已暂停公开下载，安装包校验值见 [README.md](README.md#v010测试版安装包与-sha-256-校验)。
 
 ## v0.1.0（2026-12-01 · 测试版 Pre-release）
 

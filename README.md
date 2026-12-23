@@ -1,6 +1,5 @@
 # MintPhone 实时版｜免 root 安卓实时变声器 · 手机实时变声（骁龙 NPU 不联网变声盒子）
 
-[![最新版本](https://img.shields.io/github/v/release/Link2theWorld/MintPhone-Realtime?include_prereleases&label=%E6%9C%80%E6%96%B0%E6%B5%8B%E8%AF%95%E7%89%88)](https://github.com/Link2theWorld/MintPhone-Realtime/releases)
 [![平台](https://img.shields.io/badge/platform-Android%20%E9%AA%81%E9%BE%99%208%20Gen%201%2B-3DDC84)](docs/SNAPDRAGON_NPU.md)
 [![文档主页](https://img.shields.io/badge/%E6%96%87%E6%A1%A3%E7%AB%99-link2theworld.github.io%2FMintPhone--Realtime-10b981)](https://link2theworld.github.io/MintPhone-Realtime/)
 [![知识库](https://img.shields.io/badge/%E7%9F%A5%E8%AF%86%E5%BA%93-docs%2F-0ea5e9)](docs/README.md)
@@ -26,7 +25,7 @@
 | [docs/README.md](docs/README.md) | 知识库总目录 | 一站式索引接线、芯片、授权与排障指南 |
 | [docs/WIRING_AND_SETUP.md](docs/WIRING_AND_SETUP.md) | 硬件接线与实时音频链路指南 | USB-C 声卡 / 3.5mm 转接头 / 蓝牙耳机麦三种接法、防啸叫规则、三档降噪与勿扰设置 |
 | [docs/SNAPDRAGON_NPU.md](docs/SNAPDRAGON_NPU.md) | 高通骁龙 NPU 选型与 APK 校验表 | v69 / v73 / v75 / v79 / v81 对应芯片与机型、为什么不支持非骁龙芯片、完整 SHA-256 |
-| [docs/LICENSING_AND_BETA.md](docs/LICENSING_AND_BETA.md) | 离线设备授权与测试版反馈清单 | 零联网权限下的设备码授权流程、续期与换机说明、真机测试验证项 |
+| [docs/LICENSING_AND_BETA.md](docs/LICENSING_AND_BETA.md) | 离线设备授权与测试版反馈清单 | 离线许可的导入、有效期与换机说明、真机测试验证项 |
 | [docs/FAQ.md](docs/FAQ.md) | 权威问答库（中英对照） | 高频问答与 Mintaria 家族四产品全面对比 |
 | [CHANGELOG.md](CHANGELOG.md) | 版本更新日志 | v0.1.0 测试版改动记录 |
 | [SECURITY.md](SECURITY.md) | APK 校验与零联网隐私边界 | SHA-256 核验、签名证书指纹与漏洞报告 |
@@ -45,15 +44,15 @@
 | 降噪与体验 | 降噪「关 / 中 / 强」三档（使用手机麦时可叠加手机自带降噪）、支持蓝牙耳机麦输入、变声时可自动开启勿扰模式、省电低发热优化（代价为延迟多约 0.13 秒）、修复句首电流声 |
 | 隐私与网络 | **App 不申请联网权限（无 `INTERNET` 权限）**；22 个声音模型与 NPU 运行库全部打包在 APK 内，变声 100% 离线，授权也是纯离线导入 |
 | root 要求 | **不需要 root**，不修改系统，不接管系统麦克风 |
-| 授权方式 | 离线设备许可：在「设置 → 授权」复制设备码发给作者，导入收到的许可文本；绑定单台手机，有有效期（到期前 7 天提醒） |
+| 授权方式 | 离线设备许可：在「设置 → 授权」导入；绑定单台手机，有有效期（到期前 7 天提醒） |
 
 ---
 
-## 下载 v0.1.0（测试版）与 SHA-256 校验
+## v0.1.0（测试版）安装包与 SHA-256 校验
 
-最新测试版：**[GitHub v0.1.0 (Pre-release)](https://github.com/Link2theWorld/MintPhone-Realtime/releases/tag/v0.1.0)**
+**v0.1.0 已暂停公开下载，以下信息供已有安装包的用户核对文件。**
 
-按手机的高通骁龙芯片选择**唯一对应**的安装包（每个约 **1.8GB**；装错版本打开 App 会提示应改换哪一个）：
+每种高通骁龙芯片只有**唯一对应**的安装包（每个约 **1.8GB**；装错版本打开 App 会提示应改换哪一个）：
 
 | 安装包文件名 | 适用骁龙芯片 | NPU 架构代号 | SHA-256 |
 | --- | --- | --- | --- |
@@ -69,7 +68,7 @@
 
 ## 快速安装、接线与授权
 
-1. **安装与权限**：下载对应骁龙代次的 APK 并安装（按系统提示允许未知来源安装）；首次打开允许**麦克风**和**通知**权限。
+1. **安装与权限**：安装对应骁龙代次的 APK（按系统提示允许未知来源安装）；首次打开允许**麦克风**和**通知**权限。
 2. **接入输入与输出设备**：
    ```text
    [麦克风输入：USB-C 声卡 / 耳机麦 / 蓝牙麦]
@@ -81,7 +80,7 @@
    [音频输出：USB-C 声卡输出 / 耳机监听 / 接入下游设备]
    ```
    没有 3.5mm 耳机口的手机，推荐接一个同时带麦克风输入和耳机输出的 **USB-C 声卡或转接头**。**切勿同时选「手机自带麦克风 + 手机扬声器外放」，否则会立即啸叫！** 详细接线方案见 [docs/WIRING_AND_SETUP.md](docs/WIRING_AND_SETUP.md)。
-3. **离线授权**：进入「设置 → 授权」→ 复制**设备码**发给作者 → 粘贴收到的许可并点击「导入」。换手机、卸载重装、清数据或恢复出厂设置后需重新授权。
+3. **离线授权**：进入「设置 → 授权」，粘贴作者签发的许可并点击「导入」。换手机、卸载重装、清数据或恢复出厂设置后需重新授权。
 
 ---
 
@@ -100,4 +99,4 @@
 
 - 真机测试问题与建议请提 [GitHub Issue](https://github.com/Link2theWorld/MintPhone-Realtime/issues)（**不要贴出设备码或离线许可文本**）；
 - 安全问题请按 [SECURITY.md](SECURITY.md) 私密报告；
-- 授权申请与其他联系请发邮件至 [i@fand.dev](mailto:i@fand.dev) · 作者主页 [mintryu.com](https://mintryu.com/)。
+- 其他联系请发邮件至 [i@fand.dev](mailto:i@fand.dev) · 作者主页 [mintryu.com](https://mintryu.com/)。

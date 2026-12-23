@@ -8,7 +8,7 @@
 
 ## 2. 官方 APK 完整性与签名校验
 
-请仅从 [GitHub Releases](https://github.com/Link2theWorld/MintPhone-Realtime/releases) 下载安装包，并与 Release 中的 `SHA256SUMS.txt` 或 [README.md](README.md#下载-v010测试版与-sha-256-校验) 核对文件 SHA-256：
+v0.1.0 已暂停公开下载。已有安装包的用户请与 [README.md](README.md#v010测试版安装包与-sha-256-校验) 核对文件 SHA-256：
 
 ```bash
 shasum -a 256 mintphone-realtime-0.1.0-v75.apk
