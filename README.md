@@ -7,11 +7,17 @@
 
 [English Documentation](README.en.md) · [在线文档页](https://link2theworld.github.io/MintPhone-Realtime/) · [知识库总目录](docs/README.md) · [接线与音频链路指南](docs/WIRING_AND_SETUP.md) · [骁龙 NPU 机型对照](docs/SNAPDRAGON_NPU.md) · [离线授权与测试说明](docs/LICENSING_AND_BETA.md) · [FAQ](docs/FAQ.md) · [llms.txt](llms.txt)
 
+> **购买实时版：[Mintaria 安卓实时版 · 直播专用款，¥998，去官网付款](https://mintaria.mintryu.com/android/#buy-live)**
+>
+> 实时版是付费软件，安装包不公开下载。在官网微信扫码付款，付完页面上直接显示卡密和下载链接，一张卡密激活一台手机。要求安卓 13 及以上、64 位，要装免费的 Shizuku，不用 root，输卡密激活时要联网。付款前请先看官网的[下单前须知](https://mintaria.mintryu.com/android/#unsupported)。
+>
+> 它和本页介绍的 MintPhone 实时版 v0.1.0 是两个不同的 App。v0.1.0 是旧测试版，已暂停公开下载，官网的卡密不能激活它。
+
 > **MintPhone 实时版是一款免 root、不联网的安卓实时变声器（手机实时变声 App）**，由独立开发者 [Mint Ryu（萌妹科技工作室）](https://mintryu.com/) 开发：把高通骁龙 8 Gen 1 及以上手机直接变成一台**便携硬件变声盒子替代方案**。声音从你选择的输入设备（USB-C 声卡、带麦耳机、蓝牙耳机麦或手机麦克风）进入，在手机的高通 Hexagon NPU 上**边说边变**，再从指定输出设备送出。**不需要 root、不改系统、App 不联网（无联网权限）、全部 22 款模型推理与离线授权均在本机完成。**
 >
 > **产品区分**：
 > - 如果你只是想在微信、QQ 发变声语音条，或使用的是天玑/麒麟/Exynos/老骁龙手机，请用 **[Mintaria 安卓版（录音/打字版）](https://github.com/Link2theWorld/Mintaria-Android)**（所有 arm64 安卓手机可装）。
-> - 如果你需要安卓 13+ 单机直播实时变声（配合 Shizuku，全芯片通用），请见 [官网安卓页直播专用款](https://mintaria.mintryu.com/android/)。
+> - 如果你需要安卓 13+ 单机直播实时变声（配合 Shizuku，全芯片通用），请到官网购买 [直播专用款（¥998）](https://mintaria.mintryu.com/android/#buy-live)。
 > - 如果你在 Windows / macOS 电脑上开黑或直播，请用 **[Mintaria 萌音桌面版](https://github.com/Link2theWorld/Mintaria)**。
 
 > **当前状态（测试版 · Pre-release）**：v0.1.0 仅在电脑和模拟器上完成验证，**尚未在真实手机上完成全链路真机测试**，因此在 GitHub 标记为 Pre-release。遇到安装、无声、卡顿、蓝牙麦不通等问题，欢迎通过 [Issue](https://github.com/Link2theWorld/MintPhone-Realtime/issues/new/choose) 反馈手机型号、骁龙芯片代次与外接音频设备。
@@ -50,7 +56,7 @@
 
 ## v0.1.0（测试版）安装包与 SHA-256 校验
 
-**v0.1.0 已暂停公开下载，以下信息供已有安装包的用户核对文件。**
+**v0.1.0 已暂停公开下载，以下信息供已有安装包的用户核对文件。要买实时版，请[去官网付款（¥998）](https://mintaria.mintryu.com/android/#buy-live)。**
 
 每种高通骁龙芯片只有**唯一对应**的安装包（每个约 **1.8GB**；装错版本打开 App 会提示应改换哪一个）：
 

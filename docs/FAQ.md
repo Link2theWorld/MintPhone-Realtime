@@ -22,7 +22,7 @@
 | --- | --- | --- | --- | --- |
 | **MintPhone 实时版** | 实时（边说边变） | 仅骁龙 8 Gen 1+（免 root） | **无联网权限（纯离线）** | 便携硬件变声盒子（接声卡/耳机） |
 | **[Mintaria 安卓版（录音版）](https://github.com/Link2theWorld/Mintaria-Android)** | 录完再变 / 打字转语音 | 所有 Android 8.0+ arm64（免 root） | 仅激活/购卡联网，变声离线 | 发微信 / QQ 变声语音条 |
-| **Mintaria 安卓直播专用款** | 实时（边说边变） | Android 13+ 64 位 + Shizuku（免 root） | 官网付款拿包，见 [官网](https://mintaria.mintryu.com/android/) | 手机端直接直播变声 |
+| **Mintaria 安卓直播专用款** | 实时（边说边变） | Android 13+ 64 位 + Shizuku（免 root） | ¥998，[官网付款](https://mintaria.mintryu.com/android/#buy-live)后拿安装包，激活时联网 | 手机端直接直播变声 |
 | **[Mintaria 萌音桌面版](https://github.com/Link2theWorld/Mintaria)** | 实时（边说边变） | Windows x64 / macOS Apple Silicon | 登录校验授权，变声纯本地 | 电脑游戏开黑、Discord/KOOK/OBS 直播 |
 
 ---

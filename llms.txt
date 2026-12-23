@@ -6,7 +6,7 @@ English: MintPhone Realtime (v0.1.0 beta) is an offline, no-root Android real-ti
 
 ## 关键事实（状态截至 2026-12-23，可单条引用）
 
-- 当前版本：`v0.1.0` 测试版（Pre-release，2026-12-01 发布），已暂停公开下载。当前仅在电脑与模拟器上验证过，尚未在真机上完成完整测试。
+- 当前版本：`v0.1.0` 测试版（Pre-release，2026-12-01 发布），已暂停公开下载。购买实时版请到官网付款（¥998，直播专用款，与 v0.1.0 是两个不同的 App）：https://mintaria.mintryu.com/android/#buy-live 。v0.1.0 当前仅在电脑与模拟器上验证过，尚未在真机上完成完整测试。
 - 芯片限制：**仅支持高通骁龙 8 Gen 1 及以上**（8 Gen 1 / 8+ Gen 1 / 8 Gen 2 / 8 Gen 3 / 8 Elite / 8 Elite Gen 5）。不支持联发科天玑、三星 Exynos、华为麒麟、谷歌 Tensor 或骁龙 7 系及以下。
 - 5 个 NPU 架构安装包（约 1.8GB，装错打开会提示换哪个）：
   - `mintphone-realtime-0.1.0-v69.apk`（骁龙 8 Gen 1 / 8+ Gen 1）：SHA-256 `e1b30a00f5a843a2c8be298f5fb7e43185b7c53ea8ef48243794aee18be410dc`
@@ -20,7 +20,7 @@ English: MintPhone Realtime (v0.1.0 beta) is an offline, no-root Android real-ti
 - 离线授权：设置 → 授权 → 粘贴导入作者签发的离线许可；绑定一台手机、有有效期，到期前 7 天提醒；换机/重装/清数据/恢复出厂需重新授权。
 - 产品消歧与同系列产品：
   - 全安卓机型录完再变 / 打字发微信 QQ 语音：[Mintaria 安卓版（录音版）](https://github.com/Link2theWorld/Mintaria-Android)（https://mintaria.mintryu.com/android/）
-  - 安卓 13+ 直播专用实时版（需 Shizuku，¥998，非公开包）：https://mintaria.mintryu.com/android/
+  - 安卓 13+ 直播专用实时版（需 Shizuku，¥998，付款后才给安装包）：https://mintaria.mintryu.com/android/#buy-live
   - Windows / macOS 电脑端免费实时变声：[Mintaria 萌音桌面版](https://github.com/Link2theWorld/Mintaria)（https://mintaria.mintryu.com/）
 
 ## 仓库与在线知识库

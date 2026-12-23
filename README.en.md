@@ -7,6 +7,12 @@
 
 [简体中文 README](README.md) · [Web Landing Page](https://link2theworld.github.io/MintPhone-Realtime/) · [Knowledge Base](docs/README.md) · [Wiring Guide](docs/WIRING_AND_SETUP.md) · [Snapdragon NPU Matrix](docs/SNAPDRAGON_NPU.md) · [llms.txt](llms.txt)
 
+> **Buy the real-time edition: [Mintaria for Android, real-time edition, ¥998 on the official site](https://mintaria.mintryu.com/android/#buy-live)**
+>
+> The real-time edition is paid software and its APK is not publicly downloadable. Pay with WeChat on the official site; the page then shows your card key and download link. One key activates one phone. It needs 64-bit Android 13 or later and the free Shizuku app, no root, and a network connection when you activate it.
+>
+> It is a different app from MintPhone Realtime v0.1.0 described here. v0.1.0 is an old beta whose public download is paused, and card keys from the official site do not activate it.
+
 > **MintPhone Realtime is an offline, no-root Android real-time voice changer app and portable hardware voice changer alternative** for Qualcomm Snapdragon Android phones by indie developer [Mint Ryu (萌妹科技工作室)](https://mintryu.com/). It turns a Snapdragon 8 Gen 1 or newer phone into a dedicated **offline real-time voice changer box**: audio enters from your chosen input (USB-C audio interface, wired headset mic, Bluetooth headset mic, or phone mic), is converted live on the phone's **Qualcomm Hexagon NPU**, and exits through your chosen output. **No root required, zero network permission, 100% on-device inference and offline licensing.**
 >
 > **Beta Notice:** `v0.1.0` (pre-release) has been verified on PC and emulator only and has **not yet been fully validated on physical phones**. Please report device model, Snapdragon SoC, and audio interface details in [GitHub Issues](https://github.com/Link2theWorld/MintPhone-Realtime/issues).
@@ -29,7 +35,7 @@
 
 ## v0.1.0 Beta APKs & SHA-256 Checksums
 
-**Public downloads of v0.1.0 are paused.** The checksums below are for users who already have an APK (one per Snapdragon Hexagon NPU generation, ~1.8 GB each):
+**Public downloads of v0.1.0 are paused. To buy the real-time edition, [pay on the official site (¥998)](https://mintaria.mintryu.com/android/#buy-live).** The checksums below are for users who already have an APK (one per Snapdragon Hexagon NPU generation, ~1.8 GB each):
 
 | APK File | Snapdragon SoC | Hexagon NPU | SHA-256 |
 | --- | --- | --- | --- |
