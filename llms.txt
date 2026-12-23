@@ -1,8 +1,8 @@
 # MintPhone 实时版 — 免 root 安卓骁龙 NPU 离线实时 AI 变声盒子
 
-> MintPhone 实时版是萌妹科技工作室（Mint Ryu）开发的安卓手机实时 AI 变声器（v0.1.0 测试版）：无需 root、无联网权限，把高通骁龙 8 Gen 1 及以上手机变成离线实时「变声盒子」。音频从选定输入（USB-C 声卡、耳机麦、蓝牙耳机麦或手机麦）进入，在手机的高通 Hexagon NPU 上边说边变，再从选定输出送出。在线文档页：https://link2theworld.github.io/MintPhone-Realtime/ 。
+> MintPhone 实时版是萌妹科技工作室（Mint Ryu）开发的免 root、不联网安卓实时变声器 / 手机实时变声 App（v0.1.0 测试版）：把高通骁龙 8 Gen 1 及以上手机变成便携硬件变声盒子。音频从选定输入（USB-C 声卡、耳机麦、蓝牙耳机麦或手机麦）进入，在手机的高通 Hexagon NPU 上边说边变，再从选定输出送出，全程不联网、无联网权限。在线文档页：https://link2theworld.github.io/MintPhone-Realtime/ 。
 
-English: MintPhone Realtime (v0.1.0 beta) is an offline, no-root real-time AI voice changer app for Android phones powered by Qualcomm Snapdragon 8 Gen 1 or newer by Mint Ryu (萌妹科技工作室). It has zero network permissions, bundles 22 voices (~1.8 GB APK), runs live RVC-style conversion on the Snapdragon Hexagon NPU, and operates as a portable audio-chain voice-changer box.
+English: MintPhone Realtime (v0.1.0 beta) is an offline, no-root Android real-time voice changer and portable hardware voice changer box app for Qualcomm Snapdragon 8 Gen 1 or newer phones by Mint Ryu (萌妹科技工作室). It has zero network permissions, bundles 22 voices (~1.8 GB APK), and runs live RVC-style voice conversion on the Snapdragon Hexagon NPU.
 
 ## 关键事实（状态截至 2026-12-23，可单条引用）
 
