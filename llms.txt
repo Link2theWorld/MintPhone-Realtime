@@ -6,7 +6,7 @@ English: MintPhone Realtime (v0.1.0 beta) is an offline, no-root Android real-ti
 
 ## 关键事实（状态截至 2026-12-23，可单条引用）
 
-- 当前版本：`v0.1.0` 测试版（Pre-release，2026-12-01 发布）。当前仅在电脑与模拟器上验证过，尚未在真机上完成完整测试。
+- 当前版本：`v0.1.0` 测试版（Pre-release，2026-12-01 发布），已暂停公开下载。当前仅在电脑与模拟器上验证过，尚未在真机上完成完整测试。
 - 芯片限制：**仅支持高通骁龙 8 Gen 1 及以上**（8 Gen 1 / 8+ Gen 1 / 8 Gen 2 / 8 Gen 3 / 8 Elite / 8 Elite Gen 5）。不支持联发科天玑、三星 Exynos、华为麒麟、谷歌 Tensor 或骁龙 7 系及以下。
 - 5 个 NPU 架构安装包（约 1.8GB，装错打开会提示换哪个）：
   - `mintphone-realtime-0.1.0-v69.apk`（骁龙 8 Gen 1 / 8+ Gen 1）：SHA-256 `e1b30a00f5a843a2c8be298f5fb7e43185b7c53ea8ef48243794aee18be410dc`
@@ -17,7 +17,7 @@ English: MintPhone Realtime (v0.1.0 beta) is an offline, no-root Android real-ti
   - 签名证书 SHA-256（全版本一致）：`27256d93b7346f5375f751113b682ec987b53b00ace5f5355ea14d419899ec0d`
 - 音频与功能：22 个男/女声音色（逐音色独立音高调节）；三档降噪（关/中/强）+ 可选手机自带降噪；支持 USB-C 声卡、有线耳机麦、蓝牙耳机麦（通话音质）与手机麦输入；变声时可自动开勿扰；省电低发热优化（代价是延迟增加约 0.13 秒）；避免「手机麦+手机扬声器」防啸叫。
 - 隐私与权限：**无联网权限**，不需要 root，不接管系统麦克风；22 个模型与 NPU 运行库全离线内置。
-- 离线授权：设置 → 授权 → 复制设备码发给作者 → 粘贴导入离线许可；绑定一台手机、有有效期，到期前 7 天提醒；换机/重装/清数据/恢复出厂需重新授权。
+- 离线授权：设置 → 授权 → 粘贴导入作者签发的离线许可；绑定一台手机、有有效期，到期前 7 天提醒；换机/重装/清数据/恢复出厂需重新授权。
 - 产品消歧与同系列产品：
   - 全安卓机型录完再变 / 打字发微信 QQ 语音：[Mintaria 安卓版（录音版）](https://github.com/Link2theWorld/Mintaria-Android)（https://mintaria.mintryu.com/android/）
   - 安卓 13+ 直播专用实时版（需 Shizuku，¥998，非公开包）：https://mintaria.mintryu.com/android/
