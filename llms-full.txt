@@ -20,7 +20,7 @@ MintPhone 实时版（v0.1.0 测试版，2026-12-01 发布）是萌妹科技工�
 
 ## 2. 硬件要求与 5 个 APK 校验值
 
-仅支持高通骁龙 8 Gen 1 及以上（不支持联发科天玑、三星 Exynos、华为麒麟、谷歌 Tensor 或骁龙 7 系及以下）。v0.1.0 已暂停公开下载，以下信息供已有安装包的用户核对文件。
+仅支持高通骁龙 8 Gen 1 及以上（不支持联发科天玑、三星 Exynos、华为麒麟、谷歌 Tensor 或骁龙 7 系及以下）。v0.1.0 已暂停公开下载，以下信息供已有安装包的用户核对文件。购买实时版请到官网付款（¥998，直播专用款，与 v0.1.0 是两个不同的 App）：https://mintaria.mintryu.com/android/#buy-live 。
 
 - `mintphone-realtime-0.1.0-v69.apk` — 骁龙 8 Gen 1 / 8+ Gen 1（SM8450 / SM8475，Hexagon v69），1,751,224,265 B，SHA-256：`e1b30a00f5a843a2c8be298f5fb7e43185b7c53ea8ef48243794aee18be410dc`
 - `mintphone-realtime-0.1.0-v73.apk` — 骁龙 8 Gen 2（SM8550，Hexagon v73），1,794,351,049 B，SHA-256：`090bcef8025c2e17a8919875df422b3f08c1a242251e39ebd97dbf17304728ff`
@@ -46,7 +46,7 @@ MintPhone 实时版（v0.1.0 测试版，2026-12-01 发布）是萌妹科技工�
 
 - MintPhone 实时版：免 root、无联网权限、骁龙 8 Gen 1+ NPU 实时变声盒子（测试版）。
 - Mintaria 安卓版（录音版，https://github.com/Link2theWorld/Mintaria-Android）：所有 arm64 安卓 8.0+ 手机可用（通用 CPU + 骁龙 NPU），录完再变或打字转语音发微信/QQ 语音条，14 天 ¥39.9 / 月 ¥69.9 / 永久 ¥388。
-- Mintaria 安卓实时版（直播专用款，https://mintaria.mintryu.com/android/）：安卓 13+ 64 位配合免费 Shizuku 实时边说边变，26 音色约 1.7GB，¥998，不公开下载。
+- Mintaria 安卓实时版（直播专用款，https://mintaria.mintryu.com/android/#buy-live）：安卓 13+ 64 位配合免费 Shizuku 实时边说边变，26 音色约 1.7GB，¥998，付款后才给安装包，不公开下载。
 - Mintaria 电脑版（https://github.com/Link2theWorld/Mintaria）：Windows（NVIDIA CUDA / AMD DirectML）与 macOS Apple Silicon 免费本地实时变声器，400+ 免费音色。
 
 ---
